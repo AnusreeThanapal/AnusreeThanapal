@@ -3,7 +3,7 @@
 **M.Tech Integrated — Computer Science & Engineering (Business Analytics)**  
 *Vellore Institute of Technology (VIT), Chennai*
 
-I build full-stack web applications, agentic AI systems, and cloud-native automation workflows with hands-on experience in **Azure AI Foundry**, **LangGraph**, and **FastAPI**. Passionate about the intersection of data-driven business analytics, software engineering, and LLM multi-agent orchestration — building systems that are technically solid, scalable, and high-impact.
+I build full-stack web applications, agentic AI systems, and cloud-native automation workflows with hands-on experience in **LangGraph**, **FastAPI**, **Qdrant Vector DB**, and **Azure AI Foundry**. Passionate about the intersection of data-driven business analytics, financial market surveillance, and LLM multi-agent orchestration — building systems that are technically solid, scalable, and high-impact.
 
 ---
 
@@ -20,6 +20,11 @@ I build full-stack web applications, agentic AI systems, and cloud-native automa
 
 ## 🚀 Featured Projects
 
+### 📈 [MarketVerify — Multi-Agent Indian Market Rumor Grounding Platform](https://github.com/AnusreeThanapal/MarketVerify)
+An institutional market surveillance and truth-grounding platform for listed Indian equities (BSE / NSE). Ingests unverified social media rumors in **English** and **Tamil (தமிழ்)**, orchestrating a **5-Agent LangGraph DAG** that cross-references **SEBI LODR Regulation 30 corporate disclosures**, **Bayesian source credibility priors ($\alpha=2, \beta=2$)**, and **price lead-lag dynamics** across **3 isolated Qdrant vector collections**. Features real-time Server-Sent Events (SSE) streaming decoupled via Redis Pub/Sub, an institutional light workstation theme, 4 RBAC surveillance roles, and a 100% passing test suite.  
+**Stack:** `Python 3.12` · `LangGraph` · `LangChain` · `FastAPI` · `Qdrant (3 Collections)` · `Redis Pub/Sub` · `PostgreSQL` · `React 18` · `TypeScript` · `Tailwind CSS` · `Vite` · `Pytest`  
+👉 [View Repository](https://github.com/AnusreeThanapal/MarketVerify)
+
 ### 🏥 [PulseOps AI — Autonomous Hospital Operations Platform](https://github.com/AnusreeThanapal/PulseOps_AI)
 An agentic AI operating system for autonomous hospital operations powered by **LangGraph**, **FastAPI**, and **React**. Orchestrates 8 specialized autonomous AI agents across rapid emergency triage scoring, doctor specialty matching, dynamic ICU bed allocation, diagnostic sequencing, pharmacy inventory checks, and shift bottleneck forecasting.  
 **Stack:** `LangGraph` · `FastAPI` · `React 18` · `Tailwind CSS` · `Python` · `AWS Bedrock` · `Vite` · `Recharts`  
@@ -34,18 +39,18 @@ An end-to-end intelligent predictive maintenance solution orchestrated using **A
 
 ## 🛠️ Skills & Technologies
 
-- **AI & Cloud Orchestration:** Azure AI Foundry · LangGraph · LangChain · Multi-Agent Systems · Azure OpenAI (GPT-4.1) · Amazon Bedrock · Azure AI Vision · Computer Vision
-- **Cloud & Databases:** Microsoft Azure (Blob Storage, Logic Apps, AI Foundry) · PostgreSQL · MongoDB · SQLite · SQL
-- **Backend:** FastAPI · REST APIs · Python · Pydantic · Uvicorn · Node.js
-- **Frontend:** React 18 · Tailwind CSS · Vite · Recharts · JavaScript · HTML5 · CSS3
-- **Developer Tools:** Git · GitHub · Postman · VS Code
+- **AI & Agentic Orchestration:** LangGraph · LangChain · Multi-Agent State Graphs · Azure AI Foundry · Azure OpenAI (GPT-4.1) · Amazon Bedrock · Computer Vision · Prompt Engineering
+- **Vector Databases & Storage:** Qdrant (Multi-Collection Vector Stores) · PostgreSQL (Async SQLAlchemy + Alembic) · Redis (Pub/Sub & Caching) · MongoDB · SQLite
+- **Backend & APIs:** FastAPI · REST APIs · Python 3.12 · Pydantic v2 · Uvicorn · SSE (Server-Sent Events) · JWT Authentication · Bcrypt
+- **Frontend & Workstations:** React 18 · TypeScript · Vite · Tailwind CSS · Recharts · Lucide Icons · HTML5 · CSS3
+- **Developer Tools & Ops:** Git · GitHub · Docker & Docker Compose · Postman · Pytest · VS Code
 
 ---
 
 ## ⚡ Currently
 
 - 🎓 Pursuing **3rd Year of M.Tech Integrated CSE (Business Analytics)** at **VIT Chennai**
-- 🎯 Deeply focused on **Azure AI Foundry** and **Multi-Agent State Machines** for enterprise-grade automation
+- 🎯 Deeply focused on **LangGraph Multi-Agent Workflows** and **Retrieval-Grounded AI Systems** for enterprise and regulatory automation
 - 💼 Open to **Full-Stack, AI Engineering & Business Analytics roles, internships, and freelance projects**
 
 ---
