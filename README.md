@@ -3,7 +3,7 @@
 **M.Tech Integrated — Computer Science & Engineering (Business Analytics)**  
 *Vellore Institute of Technology (VIT), Chennai*
 
-I build full-stack web applications, agentic AI systems, and cloud-native automation workflows with hands-on experience in **LangGraph**, **FastAPI**, **Qdrant Vector DB**, and **Azure AI Foundry**. Passionate about the intersection of data-driven business analytics, financial market surveillance, and LLM multi-agent orchestration — building systems that are technically solid, scalable, and high-impact.
+I build full-stack web applications, agentic AI systems, and cloud-native automation workflows with hands-on experience in **LangGraph**, **FastAPI**, **Node.js/Express**, **Qdrant Vector DB**, **MongoDB**, and **Azure AI Foundry**. Passionate about the intersection of data-driven business analytics, financial market surveillance, cyber law automation, and LLM multi-agent orchestration — building systems that are technically solid, scalable, and high-impact.
 
 ---
 
@@ -19,6 +19,11 @@ I build full-stack web applications, agentic AI systems, and cloud-native automa
 ---
 
 ## 🚀 Featured Projects
+
+### 🛡️ [ShieldHer (CampusSakhi) — AI-Driven Cyber Abuse Detection & Legal Triage Platform](https://github.com/AnusreeThanapal/ShieldHer)
+An encrypted, trauma-informed digital reporting and institutional safety platform for women and students. Features dual-portal role segregation (Students & Safety Administrators), 100% ephemeral incognito anonymous sessions, AI-powered multi-category incident classification & risk scoring, cryptographic evidence preservation with SHA-256 integrity hashing, and an automated legal complaint builder that drafts formal statutory petitions referencing **IT Act, 2000 (Sections 66C, 66D, 66E, 67)** and **IPC / Bharatiya Nyaya Sanhita (Sections 354D, 503, 509)** with one-click PDF export. Includes real-time administrative triage, repeat offender cross-account pattern correlation, and dynamic velocity analytics.  
+**Stack:** `React 19` · `Vite` · `Tailwind CSS v4` · `Node.js` · `Express 5` · `MongoDB (Mongoose)` · `Anthropic Claude API` · `JWT` · `Bcrypt` · `Recharts` · `Docker` · `Vitest` · `Jest`  
+👉 [View Repository](https://github.com/AnusreeThanapal/ShieldHer)
 
 ### 📈 [MarketVerify — Multi-Agent Indian Market Rumor Grounding Platform](https://github.com/AnusreeThanapal/MarketVerify)
 An institutional market surveillance and truth-grounding platform for listed Indian equities (BSE / NSE). Ingests unverified social media rumors in **English** and **Tamil (தமிழ்)**, orchestrating a **5-Agent LangGraph DAG** that cross-references **SEBI LODR Regulation 30 corporate disclosures**, **Bayesian source credibility priors ($\alpha=2, \beta=2$)**, and **price lead-lag dynamics** across **3 isolated Qdrant vector collections**. Features real-time Server-Sent Events (SSE) streaming decoupled via Redis Pub/Sub, an institutional light workstation theme, 4 RBAC surveillance roles, and a 100% passing test suite.  
@@ -39,18 +44,18 @@ An end-to-end intelligent predictive maintenance solution orchestrated using **A
 
 ## 🛠️ Skills & Technologies
 
-- **AI & Agentic Orchestration:** LangGraph · LangChain · Multi-Agent State Graphs · Azure AI Foundry · Azure OpenAI (GPT-4.1) · Amazon Bedrock · Computer Vision · Prompt Engineering
-- **Vector Databases & Storage:** Qdrant (Multi-Collection Vector Stores) · PostgreSQL (Async SQLAlchemy + Alembic) · Redis (Pub/Sub & Caching) · MongoDB · SQLite
-- **Backend & APIs:** FastAPI · REST APIs · Python 3.12 · Pydantic v2 · Uvicorn · SSE (Server-Sent Events) · JWT Authentication · Bcrypt
-- **Frontend & Workstations:** React 18 · TypeScript · Vite · Tailwind CSS · Recharts · Lucide Icons · HTML5 · CSS3
-- **Developer Tools & Ops:** Git · GitHub · Docker & Docker Compose · Postman · Pytest · VS Code
+- **AI & Agentic Orchestration:** LangGraph · LangChain · Multi-Agent State Graphs · Anthropic Claude · Azure AI Foundry · Azure OpenAI (GPT-4.1) · Amazon Bedrock · Computer Vision · Prompt Engineering
+- **Vector Databases & Storage:** Qdrant (Multi-Collection Vector Stores) · PostgreSQL (Async SQLAlchemy + Alembic) · MongoDB (Mongoose) · Redis (Pub/Sub & Caching) · SQLite
+- **Backend & APIs:** FastAPI · Node.js · Express 5 · REST APIs · Python 3.12 · Pydantic v2 · Uvicorn · SSE (Server-Sent Events) · JWT Authentication · Bcrypt
+- **Frontend & Workstations:** React 19 / 18 · TypeScript · Vite · Tailwind CSS v4 · Recharts · Lucide Icons · HTML5 · CSS3 · `html2pdf.js`
+- **Developer Tools & Ops:** Git · GitHub · Docker & Docker Compose · Postman · Pytest · Vitest · Jest · VS Code
 
 ---
 
 ## ⚡ Currently
 
 - 🎓 Pursuing **3rd Year of M.Tech Integrated CSE (Business Analytics)** at **VIT Chennai**
-- 🎯 Deeply focused on **LangGraph Multi-Agent Workflows** and **Retrieval-Grounded AI Systems** for enterprise and regulatory automation
+- 🎯 Deeply focused on **LangGraph Multi-Agent Workflows**, **Retrieval-Grounded AI Systems**, and **Full-Stack Safety & Surveillance Architecture**
 - 💼 Open to **Full-Stack, AI Engineering & Business Analytics roles, internships, and freelance projects**
 
 ---
