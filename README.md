@@ -41,6 +41,19 @@ An encrypted, trauma-informed digital reporting and institutional safety platfor
 👉 [View Repository](https://github.com/AnusreeThanapal/ShieldHer)
 
 ---
+## 🤝 Collaborative Projects
+
+### 🚌 [VIT Bus Tracker — Real-Time Campus Bus Tracking App](https://github.com/suprithasugumar/Bus_tracking_app)
+A real-time bus tracking mobile app built for VIT Chennai students, solving the problem of waiting blindly at bus stops. Uses a dual-login system — drivers stream live GPS coordinates to Firebase, while students view their bus's live position on an interactive map filtered by route. Includes a companion admin web dashboard for live fleet monitoring, route management, and performance analytics.  
+**Stack:** `Flutter & Dart` · `Firebase Auth & Firestore` · `Firebase Cloud Functions` · `Google Maps API` · `Leaflet & CartoDB Maps` · `HTML5/CSS3/JS`  
+👉 [View Repository](https://github.com/suprithasugumar/Bus_tracking_app) *(Collaborator)*
+
+### 🧠 [TwinCare AI — Explainable AI Health Twin Platform](https://github.com/suprithasugumar/twin-care-ai)
+An AI-powered personal health companion that builds a transparent "digital health twin" from a user's lifestyle data instead of acting as a black-box chatbot. Features daily check-ins, AI-driven coaching, trend/history analysis, a "Future Me" projection module, emergency assistance, and a dedicated explainability view so users always know *why* a recommendation was made.  
+**Stack:** `React 19` · `TanStack Start & Router` · `TypeScript` · `Vite` · `Tailwind CSS v4` · `Radix UI` · `Recharts` · `Zod` · `React Hook Form`  
+👉 [View Repository](https://github.com/suprithasugumar/twin-care-ai) *(Collaborator)*
+
+---
 
 ## 🛠️ Skills & Technologies
 
