@@ -40,6 +40,16 @@ An encrypted, trauma-informed digital reporting and institutional safety platfor
 **Stack:** `React 19` · `Vite` · `Tailwind CSS v4` · `Node.js` · `Express 5` · `MongoDB (Mongoose)` · `Anthropic Claude API` · `JWT` · `Bcrypt` · `Recharts` · `Docker` · `Vitest` · `Jest`  
 👉 [View Repository](https://github.com/AnusreeThanapal/ShieldHer)
 
+### 🌊 [CiviSentinel — Real-Time Civic Disruption Early-Warning System](https://github.com/AnusreeThanapal/CiviSentinel)
+A mission-critical early-warning and disaster-response platform that detects urban disruptions (such as flash flooding, waterlogging, and power grid failures) across smart cities like Chennai. Correlates physical IoT sensor telemetry with bilingual citizen and news streams in **Tamil (தமிழ்)** and **English** using **Apache Spark Structured Streaming** (~500m spatial grid bucketing, 5m watermarking, 2m tumbling windows). Integrates a Bayesian-inspired dynamic credibility and trust scoring engine to eliminate social noise, orchestrated with an **Apache Airflow** DAG for automated drift auditing and retraining, streaming live corroborated alerts over WebSockets to an interactive command-center operations dashboard.  
+**Stack:** `Python 3.12` · `Apache Spark (PySpark)` · `Apache Kafka` · `Apache Airflow` · `FastAPI` · `PostgreSQL (SQLAlchemy)` · `WebSockets` · `React 18` · `TypeScript` · `Leaflet` · `Docker Compose`  
+👉 [View Repository](https://github.com/AnusreeThanapal/CiviSentinel)
+
+### 🔍 [SemantiX — AI-Augmented Visual Analytics for Semantic Software Evolution](https://github.com/AnusreeThanapal/SemantiX)
+An intelligent developer tool that inspects Git repositories to answer three vital questions for every commit: *what changed*, *which parts of the architecture it reaches*, and *how risky it is*. Moves beyond raw line diffs by coupling tree-sitter structural AST diffing (Python & JavaScript) with embedding similarity (`text-embedding-3-large`) for semantic change classification. Features a **NetworkX** hop-bounded dependency impact graph (direct vs. transitive call/import analysis), structured **GPT-4o** risk & impact explanations with deterministic fallback, and a synchronized React + D3 visual interface featuring interactive commit timelines, force-directed graphs, and semantic churn hotspot treemaps.  
+**Stack:** `Python 3.11+` · `FastAPI` · `Tree-sitter` · `NetworkX` · `OpenAI / Azure OpenAI (GPT-4o)` · `SQLite` · `React 19` · `TypeScript` · `D3.js` · `Tailwind CSS` · `Pytest`  
+👉 [View Repository](https://github.com/AnusreeThanapal/SemantiX)
+
 ---
 ## 🤝 Collaborative Projects
 
@@ -57,10 +67,11 @@ An AI-powered personal health companion that builds a transparent "digital healt
 
 ## 🛠️ Skills & Technologies
 
-- **AI & Agentic Orchestration:** LangGraph · LangChain · Multi-Agent State Graphs · Anthropic Claude · Azure AI Foundry · Azure OpenAI (GPT-4.1) · Amazon Bedrock · Computer Vision · Prompt Engineering
+- **AI & Agentic Orchestration:** LangGraph · LangChain · Multi-Agent State Graphs · Anthropic Claude · Azure AI Foundry · Azure OpenAI (GPT-4.1 / GPT-4o) · Amazon Bedrock · Computer Vision · Prompt Engineering
+- **Big Data & Streaming:** Apache Spark (PySpark Structured Streaming) · Apache Kafka · Apache Airflow · NetworkX · Tree-sitter AST
 - **Vector Databases & Storage:** Qdrant (Multi-Collection Vector Stores) · PostgreSQL (Async SQLAlchemy + Alembic) · MongoDB (Mongoose) · Redis (Pub/Sub & Caching) · SQLite
-- **Backend & APIs:** FastAPI · Node.js · Express 5 · REST APIs · Python 3.12 · Pydantic v2 · Uvicorn · SSE (Server-Sent Events) · JWT Authentication · Bcrypt
-- **Frontend & Workstations:** React 19 / 18 · TypeScript · Vite · Tailwind CSS v4 · Recharts · Lucide Icons · HTML5 · CSS3 · `html2pdf.js`
+- **Backend & APIs:** FastAPI · Node.js · Express 5 · REST APIs · Python 3.12 / 3.11 · Pydantic v2 · Uvicorn · SSE · WebSockets · JWT · Bcrypt
+- **Frontend & Workstations:** React 19 / 18 · TypeScript · Vite · Tailwind CSS v4 · D3.js · Leaflet · Recharts · Lucide Icons · HTML5 · CSS3 · `html2pdf.js`
 - **Developer Tools & Ops:** Git · GitHub · Docker & Docker Compose · Postman · Pytest · Vitest · Jest · VS Code
 
 ---
